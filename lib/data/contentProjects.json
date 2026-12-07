@@ -1,0 +1,345 @@
+[
+  {
+    "id": "content-chef-1",
+    "slug": "chef-omakase-live-fire-masterclass",
+    "title": "Cinematic Chef Reel Edit",
+    "client": "chefparichaysharma",
+    "clientHandle": "https://www.instagram.com/chefparichaysharma",
+    "category": "Chefs",
+    "thumbnail": "/thumbnails/chefs/video-1.png",
+    "videoUrl": "/videos/chefs/video-1.mp4",
+    "views": "420K",
+    "viewCountRaw": 420000,
+    "likes": 12800,
+    "commentsCount": 1,
+    "audioTrack": "Raw audio pack",
+    "caption": "Beautiful plating, precise cuts, and cinematic food visuals. Turning Chef Parichay Sharma’s cooking into an engaging visual experience through smooth transitions, sound design, speed ramps, and detailed food shots. 🍽️🔥",
+    "tags": [
+      "#chefparichaysharma",
+      "#chefofinstagram",
+      "#foodreels",
+      "#foodvideography",
+      "#culinaryart",
+      "#chefcontent"
+    ],
+    "pinned": true,
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "100%",
+      "label": "Cinematic Chef Reel Edit",
+      "deliverable": "10 Signature Chef Masterclass Reels + Menu Launch"
+    },
+    "comments": [
+      {
+        "id": "cc1",
+        "username": "foodie_visuals",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop",
+        "text": "The food shots and editing are so satisfying! 🔥",
+        "timeAgo": "2d",
+        "likes": 12.8
+      }
+    ]
+  },
+  {
+    "id": "content-inf-1",
+    "slug": "streetwear-fashion-movement",
+    "title": "Monochrome Movement Fashion Reel",
+    "client": "Kuro Studio",
+    "clientHandle": "@kuro_studio",
+    "category": "Influencers",
+    "thumbnail": "/thumbnails/influencers/video-1.png",
+    "videoUrl": "/videos/influencers/video-1.mp4",
+    "views": "224K",
+    "viewCountRaw": 224000,
+    "likes": 24200,
+    "commentsCount": 265,
+    "audioTrack": "Gesaffelstein • Opr (SMP Edit)",
+    "caption": "Fast cuts, tactile fabric closeups, and analog film grain. A high-voltage drop reel engineered for D2C apparel collections that sold out the entire drop in under an hour. ⚡🧥",
+    "tags": [
+      "#fashionreels",
+      "#streetwear",
+      "#videoproduction",
+      "#apparelmarketing"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "85%",
+      "label": "Drop Sell-Out in <1 hr",
+      "deliverable": "Seasonal Launch Campaign + 20 Reels"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-doc-1",
+    "slug": "doctor-clinic-raw-vs-edited",
+    "title": "Medical Clinic: RAW vs EDITED",
+    "client": "Dr. Deepika",
+    "clientHandle": "@dr_sharma_clinic",
+    "category": "Doctors",
+    "thumbnail": "/thumbnails/docters/raw_vs_edited_comparision_video.png",
+    "videoUrl": "/videos/docters/raw_vs_edited_comparision_video.mp4",
+    "views": "397K",
+    "viewCountRaw": 397000,
+    "likes": 24890,
+    "commentsCount": 342,
+    "audioTrack": "sm_production.in • Ambient Medical Theme",
+    "caption": "RAW vs EDITED: How we take a raw 20-minute doctor consultation interview and craft it into a crisp, authoritative 45-second educational reel with synchronized Premiere Pro subtitles, animated medical B-roll, and clean audio mastering. 🩺📊",
+    "tags": [
+      "#medicalmarketing",
+      "#doctorreels",
+      "#rawvsedited",
+      "#premierepro",
+      "#healthcarevideo"
+    ],
+    "pinned": true,
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+340%",
+      "label": "Monthly Patient Inquiries",
+      "deliverable": "15 Monthly Reels + Ad Creative System"
+    },
+    "comments": [
+      {
+        "id": "c1",
+        "username": "dr_kapoor_ortho",
+        "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=200&auto=format&fit=crop",
+        "text": "Sent you a DM, need this exact editing style for our dental practice.",
+        "timeAgo": "4d",
+        "likes": 42
+      }
+    ]
+  },
+  {
+    "id": "content-doc-2",
+    "slug": "doctor-consultation-weight-loss",
+    "title": "Doctor Cabin Consultation & Care",
+    "client": "CarePlus Specialty Hospital",
+    "clientHandle": "@careplus_health",
+    "category": "Doctors",
+    "thumbnail": "/thumbnails/docters/weight_loose_25may_cover.png",
+    "videoUrl": "/videos/docters/weight_loose_25may.mp4",
+    "views": "303K",
+    "viewCountRaw": 303000,
+    "likes": 19400,
+    "commentsCount": 215,
+    "audioTrack": "sm_production.in • Original Audio",
+    "caption": "Doctor consultation breakdown: 'Yeh age ki wajah se nahi hota...'. Watch how color grading, precision jump cuts, and multi-track audio cleanup transform cabin recordings into captivating patient awareness campaigns. 💉✨",
+    "tags": [
+      "#doctorsofinstagram",
+      "#medicalreels",
+      "#videoediting",
+      "#healthcaredigital"
+    ],
+    "pinned": true,
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "4.2x",
+      "label": "Video Share Rate",
+      "deliverable": "On-site Hospital Shoot & Fast Paced Edit"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-doc-3",
+    "slug": "doctor-raw-vs-edited-part-2",
+    "title": "Medical Authority Pacing Breakdown",
+    "client": "Aesthetic Surgery Institute",
+    "clientHandle": "@aestheticsurgery_in",
+    "category": "Doctors",
+    "thumbnail": "/thumbnails/docters/video-4.png",
+    "videoUrl": "/videos/docters/video-4.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Healthcare Beats",
+    "caption": "Converting complex clinical insights into high-retention patient education. We handle script hooks, doctor on-camera confidence, and multi-angle camera setups. 🩺🎬",
+    "tags": [
+      "#healthcare",
+      "#doctorcontent",
+      "#medicalsocialmedia",
+      "#delhidoctors"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+280%",
+      "label": "Patient Consultations",
+      "deliverable": "Weekly Doctor Content Production"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-doc-4",
+    "slug": "doctor-raw-vs-edited-part-2",
+    "title": "Medical Authority Pacing Breakdown",
+    "client": "Aesthetic Surgery Institute",
+    "clientHandle": "@aestheticsurgery_in",
+    "category": "Doctors",
+    "thumbnail": "/thumbnails/docters/raw_vs_edit_diff_cover2.png",
+    "videoUrl": "/videos/docters/raw_vs_edited_comparision_video2.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Healthcare Beats",
+    "caption": "Converting complex clinical insights into high-retention patient education. We handle script hooks, doctor on-camera confidence, and multi-angle camera setups. 🩺🎬",
+    "tags": [
+      "#healthcare",
+      "#doctorcontent",
+      "#medicalsocialmedia",
+      "#delhidoctors"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+280%",
+      "label": "Patient Consultations",
+      "deliverable": "Weekly Doctor Content Production"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-cinematic-1",
+    "slug": "SpeedRamp-cinematic",
+    "title": "Speed Ramp Cinematic Shot",
+    "client": "Not Known",
+    "clientHandle": "@not-known",
+    "category": "Cinematics",
+    "thumbnail": "/thumbnails/cinematic/SpeedRamp_Cinematic.png",
+    "videoUrl": "/videos/cinematic/SpeedRamp_Cinematic.MP4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Cinematic Beats",
+    "caption": "Converted a drown shot to 4k drone cinematic drone shot",
+    "tags": [
+      "#cinematography",
+      "#drone",
+      "#cinematic",
+      "#speedramp"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+280%",
+      "label": "Client Work",
+      "deliverable": "Cinematic drone work"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-event-1",
+    "slug": "SpeedRamp-cinematic",
+    "title": "Speed Ramp Cinematic Shot",
+    "client": "Not Known",
+    "clientHandle": "@not-known",
+    "category": "Events",
+    "thumbnail": "/thumbnails/events/Lekka.png",
+    "videoUrl": "/videos/events/Lekka.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Event Beats",
+    "caption": "Converted a drown shot and multi camera shots to cinematic shot",
+    "tags": [
+      "#eventsEdit",
+      "#drone",
+      "#cinematic",
+      "#speedramp"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+40%",
+      "label": "Event Work",
+      "deliverable": "Event work"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-cafe-1",
+    "slug": "SpeedRamp-cinematic",
+    "title": "Speed Ramp Cinematic Shot",
+    "client": "Not Known",
+    "clientHandle": "@not-known",
+    "category": "Cafes",
+    "thumbnail": "/thumbnails/cafes/video-1.png",
+    "videoUrl": "/videos/cafes/video-1.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Event Beats",
+    "caption": "Converted a drown shot and multi camera shots to cinematic shot",
+    "tags": [
+      "#eventsEdit",
+      "#drone",
+      "#cinematic",
+      "#speedramp"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+40%",
+      "label": "Event Work",
+      "deliverable": "Event work"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-interior-1",
+    "slug": "shreya-interiors",
+    "title": "Shreya Interiors",
+    "client": "Shreya Interiors",
+    "clientHandle": "@shreya-interiors",
+    "category": "Interior",
+    "thumbnail": "/thumbnails/interior-designers/video-1.png",
+    "videoUrl": "/videos/interior-designers/video-1.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Interior Designers",
+    "caption": "Converted a drown shot and multi camera shots to cinematic shot",
+    "tags": [
+      "#eventsEdit",
+      "#drone",
+      "#cinematic",
+      "#speedramp"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+40%",
+      "label": "Event Work",
+      "deliverable": "Event work"
+    },
+    "comments": []
+  },
+  {
+    "id": "content-pg-rooms-1",
+    "slug": "Campus PG",
+    "title": "Campus PG",
+    "client": "Campus PG",
+    "clientHandle": "@campus-pg",
+    "category": "PG_room",
+    "thumbnail": "/thumbnails/pg-rooms/video-1.png",
+    "videoUrl": "/videos/pg-rooms/video-1.mp4",
+    "views": "229K",
+    "viewCountRaw": 229000,
+    "likes": 18700,
+    "commentsCount": 198,
+    "audioTrack": "sm_production.in • Campus PG",
+    "caption": "Converted a drown shot and multi camera shots to cinematic shot",
+    "tags": [
+      "#pgRooms",
+      "#pgRoomsEdit",
+      "#cinematic",
+      "#pg"
+    ],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+40%",
+      "label": "PG Work",
+      "deliverable": "PG Rooms Work"
+    },
+    "comments": []
+  }
+]

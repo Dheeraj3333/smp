@@ -1,0 +1,160 @@
+[
+  {
+    "id": "tech-web-1",
+    "slug": "vanguard-fintech-digital-flagship-video",
+    "title": "Next.js Web Experience & Telemetry UI",
+    "client": "Vanguard Pay",
+    "clientHandle": "@vanguard_pay",
+    "category": "Websites",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/websites/vanguard-fintech-demo.mp4",
+    "views": "151K",
+    "viewCountRaw": 151000,
+    "likes": 12800,
+    "commentsCount": 147,
+    "audioTrack": "sm_production.in • Cyber Tech Pulse",
+    "caption": "Next.js App Router meets real-time financial telemetry. Sub-100ms first input delay, dark-mode tactile physics, and zero-latency WebGL liquidity visualizer. 💻⚡",
+    "tags": ["#webdevelopment", "#nextjs", "#saasmarketing", "#softwareengineering", "#typescript"],
+    "pinned": true,
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+148%",
+      "label": "Enterprise Demo Bookings",
+      "deliverable": "Full Next.js Digital Flagship + 3D Motion"
+    },
+    "relatedCaseStudySlug": "vanguard-fintech-digital-flagship",
+    "comments": [
+      {
+        "id": "tc1",
+        "username": "react_developer",
+        "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200&auto=format&fit=crop",
+        "text": "The scroll physics and canvas rendering are insanely smooth!",
+        "timeAgo": "1d",
+        "likes": 84
+      }
+    ]
+  },
+  {
+    "id": "tech-web-2",
+    "slug": "aurora-automotive-interactive-configurator",
+    "title": "3D Interactive Vehicle Configurator",
+    "client": "Aurora Motors",
+    "clientHandle": "@aurora_motors",
+    "category": "Websites",
+    "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/websites/aurora-automotive-configurator.mp4",
+    "views": "218K",
+    "viewCountRaw": 218000,
+    "likes": 19800,
+    "commentsCount": 204,
+    "audioTrack": "sm_production.in • Velocity Audio Master",
+    "caption": "Real-time 3D Three.js lighting shaders, custom wheel and interior leather customizer, and instantaneous checkout reservation pipeline. 🏎️✨",
+    "tags": ["#threejs", "#webgl", "#automotivetech", "#creativecoding"],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "+210%",
+      "label": "Pre-Order Reservations",
+      "deliverable": "3D Web Configurator + Campaign Flagship"
+    },
+    "relatedCaseStudySlug": "aurora-automotive-cinematic-launch",
+    "comments": []
+  },
+  {
+    "id": "tech-web-3",
+    "slug": "kuro-headless-ecommerce-experience",
+    "title": "Sub-Second Headless Commerce",
+    "client": "Kuro Studio",
+    "clientHandle": "@kuro_studio",
+    "category": "Websites",
+    "thumbnail": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/websites/kuro-headless-ecommerce.mp4",
+    "views": "142K",
+    "viewCountRaw": 142000,
+    "likes": 13900,
+    "commentsCount": 131,
+    "audioTrack": "sm_production.in • Minimal Groove",
+    "caption": "Next.js + Shopify Storefront API with instant cart sliding, 3D garment lookbook viewer, and custom high-converting drop checkout queue. 🛍️🔥",
+    "tags": ["#headlesscommerce", "#shopifyplus", "#nextjs15", "#d2cbrand"],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "85%",
+      "label": "Drop Sell-Out Rate",
+      "deliverable": "Headless E-commerce & Mobile App"
+    },
+    "comments": []
+  },
+  {
+    "id": "tech-soft-1",
+    "slug": "hyperion-ai-node-graph-studio",
+    "title": "AI Visual Programming Studio",
+    "client": "Hyperion Labs",
+    "clientHandle": "@hyperion_labs",
+    "category": "Software",
+    "thumbnail": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/software/hyperion-ai-node-studio.mp4",
+    "views": "194K",
+    "viewCountRaw": 194000,
+    "likes": 16400,
+    "commentsCount": 182,
+    "audioTrack": "sm_production.in • Kinetic Synth Grid",
+    "caption": "Infinite canvas interface with GPU-accelerated bezier connectors, real-time WebSockets multiplayer sync, and live token execution streaming. 🧠⚡",
+    "tags": ["#aiinterface", "#react19", "#fullstack", "#websockets", "#webgl"],
+    "pinned": true,
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "25,000+",
+      "label": "Active Beta Developers",
+      "deliverable": "Node-Graph Studio + Design System"
+    },
+    "relatedCaseStudySlug": "hyperion-ai-interface-system",
+    "comments": []
+  },
+  {
+    "id": "tech-soft-2",
+    "slug": "solis-energy-telemetry-dashboard",
+    "title": "Clean Energy Real-Time Telemetry",
+    "client": "Solis Infrastructure",
+    "clientHandle": "@solis_energy",
+    "category": "Software",
+    "thumbnail": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/software/solis-energy-telemetry.mp4",
+    "views": "112K",
+    "viewCountRaw": 112000,
+    "likes": 9800,
+    "commentsCount": 89,
+    "audioTrack": "sm_production.in • Atmospheric Pulse",
+    "caption": "Gigawatt power grid dashboard rendering live wind turbine telemetry, geospatial maps, and predictive power output algorithms. ⚡🌐",
+    "tags": ["#datavisualization", "#telemetry", "#dashboards", "#enterpriseengineering"],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "$1.4B",
+      "label": "Institutional Pipeline",
+      "deliverable": "Enterprise Telemetry Platform"
+    },
+    "comments": []
+  },
+  {
+    "id": "tech-soft-3",
+    "slug": "smp-internal-creative-pipeline-tool",
+    "title": "Studio Video Render & Delivery Cloud",
+    "client": "SMP Production",
+    "clientHandle": "@sm_production.in",
+    "category": "Software",
+    "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=900&auto=format&fit=crop",
+    "videoUrl": "/videos/software/smp-internal-creative-pipeline.mp4",
+    "views": "180K",
+    "viewCountRaw": 180000,
+    "likes": 15400,
+    "commentsCount": 160,
+    "audioTrack": "sm_production.in • Studio Code Beats",
+    "caption": "Our proprietary cloud client review portal: frame-accurate timecode comments, instant 4K ProRes proxy streaming, and automated subtitle syncing. 🎬🚀",
+    "tags": ["#internalsw", "#creativecloud", "#fullstack", "#videoengineering"],
+    "aspectRatio": "9:16",
+    "clientOutcome": {
+      "metric": "10x",
+      "label": "Review Speed Improvement",
+      "deliverable": "Custom Client Portal & Review Pipeline"
+    },
+    "comments": []
+  }
+]

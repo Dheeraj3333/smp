@@ -1,0 +1,188 @@
+[
+  {
+    "id": "h-chefs",
+    "name": "Chefs",
+    "slug": "chefs",
+    "category": "Chefs",
+    "coverImage": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=800&auto=format&fit=crop",
+    "videos": [
+      {
+        "id": "v-chef-1",
+        "title": "Artisanal Omakase & Live Flame Masterclass",
+        "subtitle": "Chef Marco Viviani",
+        "videoUrl": "/videos/chefs/video-1.mp4",
+        "poster": "",
+        "caption": "Sizzling high-heat wok action, flame flares, and precision knife craftsmanship captured at 120fps with tactile ASMR sound design.",
+        "duration": 12,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+
+
+  {
+    "id": "h-doctors",
+    "name": "Doctors",
+    "slug": "doctors",
+    "category": "Doctors",
+    "coverImage": "/thumbnails/docters/raw_vs_edited_comparision_video.png",
+    "videos": [
+      {
+        "id": "v-doc-1",
+        "title": "RAW vs EDITED Transformation",
+        "subtitle": "Dr. Deepika",
+        "videoUrl": "/videos/docters/raw_vs_edited_comparision_video.mp4",
+        "poster": "/thumbnails/docters/raw_vs_edited_comparision_video.png",
+        "caption": "How we transform a raw doctor consultation into high-retention patient education with animated B-roll, subtitles, and clean audio mastering.",
+        "duration": 12,
+        "ctaText": "Full Story",
+        "ctaLink": "https://www.instagram.com/stories/highlights/18349629289220194/"
+      },
+      {
+        "id": "v-doc-2",
+        "title": "Weight Loss & Patient Care",
+        "subtitle": "CarePlus Specialty Clinic",
+        "videoUrl": "/videos/docters/weight_loose_25may.mp4",
+        "poster": "/thumbnails/docters/weight_loose_25may_cover.png",
+        "caption": "Crisp subtitle timing, high-authority pacing, and clean clinical messaging that converts viewers into consultations.",
+        "duration": 15,
+        "ctaText": "Full Story",
+        "ctaLink": "https://www.instagram.com/stories/highlights/18349629289220194/"
+      },
+      {
+        "id": "v-doc-3",
+        "title": "RAW vs EDITED Part 2",
+        "subtitle": "Retention Framework",
+        "videoUrl": "/videos/docters/raw_vs_edited_comparision_video2.mp4",
+        "poster": "/thumbnails/docters/raw_vs_edited_comparision_video2_cover.png",
+        "caption": "Precision jump cuts, audio denoising, and visual cues to keep patient retention above 85% throughout the entire video.",
+        "duration": 14,
+        "ctaText": "Full Story",
+        "ctaLink": "https://www.instagram.com/stories/highlights/18349629289220194/"
+      },
+      {
+        "id": "v-doc-4",
+        "title": "Aesthetic Dermatology & Skin Care",
+        "subtitle": "Clinic Authority",
+        "videoUrl": "/videos/docters/video-4.mp4",
+        "poster": "/thumbnails/docters/video-4_cover.png",
+        "caption": "Educating patients on laser resurfacing, acne solutions, and skin barrier health with high-definition clinical visuals.",
+        "duration": 13,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "h-interior",
+    "name": "Interior Designers",
+    "slug": "interior",
+    "category": "Interior",
+    "coverImage": "/thumbnails/interior-designers/video-1.png",
+    "videos": [
+      {
+        "id": "v-int-1",
+        "title": "Luxury Architecture Tours",
+        "subtitle": "4K Architectural Walkthroughs",
+        "videoUrl": "/videos/interior-designers/video-1.mp4",
+        "poster": "/thumbnails/interior-designers/video-1.png",
+        "caption": "Dynamic speed ramps, natural golden hour lighting, and tactile texture closeups for premier interior studios.",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "h-pg",
+    "name": "PG_room",
+    "slug": "pg_room",
+    "category": "PG_room",
+    "coverImage": "/thumbnails/pg-rooms/video-1.png",
+    "videos": [
+      {
+        "id": "v-pg-1",
+        "title": "Coliving & PG Living Walkthrough",
+        "subtitle": "Youth Housing Experience",
+        "videoUrl": "/videos/pg-rooms/video-1.mp4",
+        "poster": "/thumbnails/pg-rooms/video-1.png",
+        "caption": "Engaging student & professional hostel walkthroughs highlighting safety, hygiene, community, and amenities.",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "h-cafes",
+    "name": "Cafes",
+    "slug": "cafes",
+    "category": "Cafes",
+    "coverImage": "/thumbnails/cafes/video-1.png",
+    "videos": [
+      {
+        "id": "v-cafe-1",
+        "title": "Artisanal Coffee & Food",
+        "subtitle": "Hospitality Showreels",
+        "videoUrl": "/videos/cafes/video-1.mp4",
+        "poster": "/thumbnails/cafes/video-1.png",
+        "caption": "Sensory ASMR espresso pours, sourdough crumb reveals, and atmospheric evening cafe ambiance.",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "h-influencers",
+    "name": "Influencers",
+    "slug": "influencers",
+    "category": "Influencers",
+    "coverImage": "/thumbnails/influencers/video-1.png",
+    "videos": [
+      {
+        "id": "v-inf-1",
+        "title": "Streetwear & D2C Apparel Drop",
+        "subtitle": "Lookbooks & Motion",
+        "videoUrl": "/videos/influencers/video-1.mp4",
+        "poster": "/thumbnails/influencers/video-1.png",
+        "caption": "Kinetic typography, analog grain textures, and fast-paced editorial transitions for modern fashion brands.",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "h-events",
+    "name": "Events",
+    "slug": "events",
+    "category": "Events",
+    "coverImage": "/thumbnails/events/Lekka.png",
+    "videos": [
+      {
+        "id": "v-evt-1",
+        "title": "SpeedRamp-cinematic",
+        "subtitle": "Lekka Cinematic",
+        "videoUrl": "/videos/events/Lekka.mp4",
+        "poster": "/thumbnails/events/Lekka.png",
+        "caption": "Lekka Cinematic",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      },
+      {
+        "id": "v-evt-2",
+        "title": "SpeedRamp-cinematic",
+        "subtitle": "Lekka Cinematic",
+        "videoUrl": "/videos/cinematic/SpeedRamp_Cinematic.MP4",
+        "poster": "/thumbnails/cinematic/SpeedRamp_Cinematic.png",
+        "caption": "Lekka Cinematic",
+        "duration": 10,
+        "ctaText": "Full Story",
+        "ctaLink": "/contact"
+      }
+    ]
+  }
+]

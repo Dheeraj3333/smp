@@ -1,0 +1,9 @@
+export { InstagramWorkFeed } from "./InstagramWorkFeed";
+export { InstagramHeader } from "./InstagramHeader";
+export { InstagramHighlights } from "./InstagramHighlights";
+export { InstagramTabs } from "./InstagramTabs";
+export { InstagramReelCard } from "./InstagramReelCard";
+export { InstagramGridCard } from "./InstagramGridCard";
+export { InstagramTaggedCard } from "./InstagramTaggedCard";
+export { ReelModal } from "./ReelModal";
+export { StoryModal } from "./StoryModal";
